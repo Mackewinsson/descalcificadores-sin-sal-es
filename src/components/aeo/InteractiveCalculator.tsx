@@ -3,6 +3,13 @@
 import { useState } from "react";
 import { nicheConfig } from "@/config/niche.config";
 
+export const CALCULATOR_PREFILL_EVENT = "aeo:prefill-lead";
+
+export interface CalculatorPrefillDetail {
+  city: string;
+  details: string;
+}
+
 export function InteractiveCalculator() {
   const { calculator, areaServed } = nicheConfig;
   const [bathrooms, setBathrooms] = useState<number>(calculator.defaultBathrooms);
@@ -41,14 +48,25 @@ export function InteractiveCalculator() {
           ? "Agua dura"
           : "Agua muy dura";
 
+  function handlePrefill() {
+    if (typeof window === "undefined") return;
+    const detail: CalculatorPrefillDetail = {
+      city,
+      details: `${activeProfile.label}, ${hardnessFh} °fH, ${activeOption.shortLabel} (est. ${minTotal.toLocaleString("es-ES")}–${maxTotal.toLocaleString("es-ES")} €)`,
+    };
+    window.dispatchEvent(
+      new CustomEvent<CalculatorPrefillDetail>(CALCULATOR_PREFILL_EVENT, { detail })
+    );
+  }
+
   return (
     <section
       id="calculadora"
-      className="my-8 rounded-2xl border border-slate-200 bg-slate-900 p-6 text-white shadow-sm"
+      className="my-8 rounded-2xl border border-[var(--theme-border)] bg-[var(--theme-surface)] p-6 text-[var(--theme-text)] shadow-sm"
     >
       <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
-        <h2 className="text-xl font-bold text-white">{calculator.title}</h2>
-        <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-xs font-semibold text-emerald-300">
+        <h2 className="text-xl font-bold text-[var(--theme-text)]">{calculator.title}</h2>
+        <span className="rounded-full bg-[var(--theme-badge)]/15 px-3 py-1 text-xs font-semibold text-[var(--theme-badge)] ring-1 ring-[var(--theme-badge)]/30">
           Caudal {activeProfile.flowRate} · {hardnessLabel}
         </span>
       </div>
@@ -57,7 +75,7 @@ export function InteractiveCalculator() {
         <div>
           <label
             htmlFor="calc-bathrooms"
-            className="block text-xs font-semibold uppercase tracking-wide text-slate-300 mb-2"
+            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
           >
             Vivienda / Baños
           </label>
@@ -65,7 +83,7 @@ export function InteractiveCalculator() {
             id="calc-bathrooms"
             value={bathrooms}
             onChange={(e) => setBathrooms(Number(e.target.value))}
-            className="w-full rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none"
+            className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
           >
             {calculator.bathroomProfiles.map((profile) => (
               <option key={profile.id} value={profile.id}>
@@ -73,7 +91,7 @@ export function InteractiveCalculator() {
               </option>
             ))}
           </select>
-          <p className="mt-1.5 text-xs text-slate-400">
+          <p className="mt-1.5 text-xs text-[var(--theme-muted)]">
             Caudal punta estimado: {activeProfile.flowRate}
           </p>
         </div>
@@ -81,9 +99,9 @@ export function InteractiveCalculator() {
         <div>
           <label
             htmlFor="calc-hardness"
-            className="block text-xs font-semibold uppercase tracking-wide text-slate-300 mb-2"
+            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
           >
-            Dureza: <span className="text-white text-sm">{hardnessFh} °fH</span>
+            Dureza: <span className="text-[var(--theme-text)] text-sm">{hardnessFh} °fH</span>
           </label>
           <input
             id="calc-hardness"
@@ -93,9 +111,9 @@ export function InteractiveCalculator() {
             step={1}
             value={hardnessFh}
             onChange={(e) => setHardnessFh(Number(e.target.value))}
-            className="w-full accent-emerald-400 cursor-pointer"
+            className="w-full accent-[var(--theme-accent)] cursor-pointer"
           />
-          <div className="flex justify-between text-[11px] text-slate-400 mt-1">
+          <div className="flex justify-between text-[11px] text-[var(--theme-muted)] mt-1">
             <span>{calculator.hardnessMinFh} °fH (blanda)</span>
             <span>{calculator.hardnessMaxFh} °fH (extrema)</span>
           </div>
@@ -104,7 +122,7 @@ export function InteractiveCalculator() {
         <div>
           <label
             htmlFor="calc-option"
-            className="block text-xs font-semibold uppercase tracking-wide text-slate-300 mb-2"
+            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
           >
             Tecnología
           </label>
@@ -112,7 +130,7 @@ export function InteractiveCalculator() {
             id="calc-option"
             value={selectedId}
             onChange={(e) => setSelectedId(e.target.value)}
-            className="w-full rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none"
+            className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
           >
             {calculator.options.map((opt) => (
               <option key={opt.id} value={opt.id}>
@@ -120,13 +138,13 @@ export function InteractiveCalculator() {
               </option>
             ))}
           </select>
-          <p className="mt-1.5 text-xs text-slate-400">{activeOption.notes}</p>
+          <p className="mt-1.5 text-xs text-[var(--theme-muted)]">{activeOption.notes}</p>
         </div>
 
         <div>
           <label
             htmlFor="calc-city"
-            className="block text-xs font-semibold uppercase tracking-wide text-slate-300 mb-2"
+            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
           >
             Provincia / Ciudad
           </label>
@@ -134,7 +152,7 @@ export function InteractiveCalculator() {
             id="calc-city"
             value={city}
             onChange={(e) => setCity(e.target.value)}
-            className="w-full rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-white focus:border-emerald-400 focus:outline-none"
+            className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
           >
             {areaServed.map((area) => (
               <option key={area} value={area}>
@@ -152,19 +170,19 @@ export function InteractiveCalculator() {
         </div>
       ) : null}
 
-      <div className="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-xl bg-slate-800/90 p-4 border border-slate-700">
+      <div className="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-xl bg-[var(--theme-surface-elevated)] p-4 border border-[var(--theme-border)]">
         <div className="space-y-1">
-          <p className="text-xs uppercase tracking-wider text-slate-400">
+          <p className="text-xs uppercase tracking-wider text-[var(--theme-muted)]">
             Presupuesto total instalado en {city} ({activeProfile.label} · {hardnessFh} °fH)
           </p>
-          <p className="text-2xl font-extrabold text-emerald-400">
+          <p className="text-2xl font-extrabold text-[var(--theme-accent)]">
             {minTotal.toLocaleString("es-ES")} € – {maxTotal.toLocaleString("es-ES")} €
           </p>
-          <p className="text-xs text-slate-300">
+          <p className="text-xs text-[var(--theme-text)]/85">
             Equipo: {minEquip.toLocaleString("es-ES")}–{maxEquip.toLocaleString("es-ES")} € · Instalación fontanero:{" "}
             {activeOption.minInstall}–{activeOption.maxInstall} €
           </p>
-          <p className="text-[11px] text-slate-400">
+          <p className="text-[11px] text-[var(--theme-muted)]">
             Mantenimiento: {activeOption.annualMaintenance} · Rechazo de agua: {activeOption.waterWasteLitersYear}
             {saltOption && activeOption.id !== "sal"
               ? ` (vs ${saltOption.waterWasteLitersYear} en equipo con sal)`
@@ -173,15 +191,8 @@ export function InteractiveCalculator() {
         </div>
         <a
           href="#presupuesto"
-          onClick={() => {
-            const summary = `${activeProfile.label}, ${hardnessFh} °fH, ${activeOption.shortLabel} (est. ${minTotal.toLocaleString("es-ES")}–${maxTotal.toLocaleString("es-ES")} €)`;
-            window.dispatchEvent(
-              new CustomEvent("descalcificadores:prefill-lead", {
-                detail: { city, details: summary },
-              })
-            );
-          }}
-          className="inline-flex items-center justify-center rounded-lg bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-emerald-400 transition-colors shrink-0"
+          onClick={handlePrefill}
+          className="inline-flex items-center justify-center rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors shrink-0"
         >
           Pedir precio en {city}
         </a>
