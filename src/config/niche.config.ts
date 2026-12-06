@@ -21,7 +21,7 @@ export interface CalculatorOption {
 }
 
 const siteUrl = (
-  process.env.SITE_URL || "https://descalcificadoressinsal.es"
+  process.env.SITE_URL || "https://descalcificarsinsal.com"
 ).replace(/\/+$/, "");
 
 export const nicheConfig = {
