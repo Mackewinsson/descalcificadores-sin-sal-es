@@ -22,8 +22,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   } as CSSProperties;
 
   return (
-    <html lang={nicheConfig.language} style={themeStyle} className="h-full antialiased">
-      <body className="min-h-full flex flex-col bg-[var(--theme-bg)] text-[var(--theme-text)] font-sans selection:bg-[var(--theme-accent)] selection:text-[var(--theme-accent-text)]">
+    <html
+      lang={nicheConfig.language}
+      style={themeStyle}
+      className="h-full antialiased"
+    >
+      <body className="min-h-full flex flex-col overflow-x-hidden bg-[var(--theme-bg)] text-[var(--theme-text)] font-sans selection:bg-[var(--theme-accent)] selection:text-[var(--theme-accent-text)]">
         <SiteHeader />
         <div className="flex-1">{children}</div>
         <SiteFooter />
