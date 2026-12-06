@@ -62,28 +62,34 @@ export function InteractiveCalculator() {
   return (
     <section
       id="calculadora"
-      className="my-8 rounded-2xl border border-[var(--theme-border)] bg-[var(--theme-surface)] p-6 text-[var(--theme-text)] shadow-sm"
+      className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 text-slate-900 shadow-sm"
     >
-      <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
-        <h2 className="text-xl font-bold text-[var(--theme-text)]">{calculator.title}</h2>
-        <span className="rounded-full bg-[var(--theme-badge)]/15 px-3 py-1 text-xs font-semibold text-[var(--theme-badge)] ring-1 ring-[var(--theme-badge)]/30">
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-6 min-w-0">
+        <div className="min-w-0">
+          <p className="text-xs font-bold uppercase tracking-wider text-[var(--theme-accent)] mb-1">
+            Dimensionamiento técnico
+          </p>
+          <h2 className="text-xl sm:text-2xl font-bold text-slate-900">{calculator.title}</h2>
+        </div>
+        <span className="rounded-full bg-cyan-50 border border-cyan-200 px-3.5 py-1 text-xs font-semibold text-cyan-900 shrink-0">
           Caudal {activeProfile.flowRate} · {hardnessLabel}
         </span>
       </div>
 
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-        <div>
+        <div className="min-w-0">
           <label
             htmlFor="calc-bathrooms"
-            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
+            className="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2"
           >
             Vivienda / Baños
           </label>
           <select
             id="calc-bathrooms"
+            name="bathrooms"
             value={bathrooms}
             onChange={(e) => setBathrooms(Number(e.target.value))}
-            className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+            className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 py-2 text-base sm:text-sm text-slate-900 focus:border-[var(--theme-accent)] focus:outline-none"
           >
             {calculator.bathroomProfiles.map((profile) => (
               <option key={profile.id} value={profile.id}>
@@ -91,46 +97,50 @@ export function InteractiveCalculator() {
               </option>
             ))}
           </select>
-          <p className="mt-1.5 text-xs text-[var(--theme-muted)]">
+          <p className="mt-1.5 text-xs text-slate-600">
             Caudal punta estimado: {activeProfile.flowRate}
           </p>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label
             htmlFor="calc-hardness"
-            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
+            className="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2"
           >
-            Dureza: <span className="text-[var(--theme-text)] text-sm">{hardnessFh} °fH</span>
+            Dureza: <span className="text-[var(--theme-accent)] text-sm font-extrabold">{hardnessFh} °fH</span>
           </label>
-          <input
-            id="calc-hardness"
-            type="range"
-            min={calculator.hardnessMinFh}
-            max={calculator.hardnessMaxFh}
-            step={1}
-            value={hardnessFh}
-            onChange={(e) => setHardnessFh(Number(e.target.value))}
-            className="w-full accent-[var(--theme-accent)] cursor-pointer"
-          />
-          <div className="flex justify-between text-[11px] text-[var(--theme-muted)] mt-1">
+          <div className="flex min-h-[44px] items-center">
+            <input
+              id="calc-hardness"
+              name="hardnessFh"
+              type="range"
+              min={calculator.hardnessMinFh}
+              max={calculator.hardnessMaxFh}
+              step={1}
+              value={hardnessFh}
+              onChange={(e) => setHardnessFh(Number(e.target.value))}
+              className="w-full accent-[#0E7490] cursor-pointer"
+            />
+          </div>
+          <div className="flex justify-between text-[11px] text-slate-600 mt-1">
             <span>{calculator.hardnessMinFh} °fH (blanda)</span>
             <span>{calculator.hardnessMaxFh} °fH (extrema)</span>
           </div>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label
             htmlFor="calc-option"
-            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
+            className="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2"
           >
             Tecnología
           </label>
           <select
             id="calc-option"
+            name="technology"
             value={selectedId}
             onChange={(e) => setSelectedId(e.target.value)}
-            className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+            className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 py-2 text-base sm:text-sm text-slate-900 focus:border-[var(--theme-accent)] focus:outline-none"
           >
             {calculator.options.map((opt) => (
               <option key={opt.id} value={opt.id}>
@@ -138,21 +148,22 @@ export function InteractiveCalculator() {
               </option>
             ))}
           </select>
-          <p className="mt-1.5 text-xs text-[var(--theme-muted)]">{activeOption.notes}</p>
+          <p className="mt-1.5 text-xs text-slate-600">{activeOption.notes}</p>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label
             htmlFor="calc-city"
-            className="block text-xs font-semibold uppercase tracking-wide text-[var(--theme-muted)] mb-2"
+            className="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-2"
           >
             Provincia / Ciudad
           </label>
           <select
             id="calc-city"
+            name="city"
             value={city}
             onChange={(e) => setCity(e.target.value)}
-            className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+            className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 py-2 text-base sm:text-sm text-slate-900 focus:border-[var(--theme-accent)] focus:outline-none"
           >
             {areaServed.map((area) => (
               <option key={area} value={area}>
@@ -164,25 +175,28 @@ export function InteractiveCalculator() {
       </div>
 
       {isOverRecommended ? (
-        <div className="mt-4 rounded-lg border border-amber-400/40 bg-amber-500/10 px-4 py-2.5 text-xs text-amber-200">
+        <div
+          role="status"
+          className="mt-5 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-900"
+        >
           Aviso técnico: con {hardnessFh} °fH superas el rango óptimo de {activeOption.shortLabel} (hasta{" "}
           {activeOption.maxRecommendedFh} °fH). Valora un sistema TAC de doble etapa o un descalcificador de resinas con sal.
         </div>
       ) : null}
 
-      <div className="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-xl bg-[var(--theme-surface-elevated)] p-4 border border-[var(--theme-border)]">
-        <div className="space-y-1">
-          <p className="text-xs uppercase tracking-wider text-[var(--theme-muted)]">
+      <div className="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-xl bg-cyan-50/70 p-5 border border-cyan-200 min-w-0">
+        <div className="space-y-1 min-w-0">
+          <p className="text-xs font-semibold uppercase tracking-wider text-slate-700">
             Presupuesto total instalado en {city} ({activeProfile.label} · {hardnessFh} °fH)
           </p>
-          <p className="text-2xl font-extrabold text-[var(--theme-accent)]">
+          <p className="text-2xl sm:text-3xl font-extrabold text-[var(--theme-accent)]">
             {minTotal.toLocaleString("es-ES")} € – {maxTotal.toLocaleString("es-ES")} €
           </p>
-          <p className="text-xs text-[var(--theme-text)]/85">
+          <p className="text-xs font-medium text-slate-700">
             Equipo: {minEquip.toLocaleString("es-ES")}–{maxEquip.toLocaleString("es-ES")} € · Instalación fontanero:{" "}
             {activeOption.minInstall}–{activeOption.maxInstall} €
           </p>
-          <p className="text-[11px] text-[var(--theme-muted)]">
+          <p className="text-xs text-slate-600">
             Mantenimiento: {activeOption.annualMaintenance} · Rechazo de agua: {activeOption.waterWasteLitersYear}
             {saltOption && activeOption.id !== "sal"
               ? ` (vs ${saltOption.waterWasteLitersYear} en equipo con sal)`
@@ -192,7 +206,7 @@ export function InteractiveCalculator() {
         <a
           href="#presupuesto"
           onClick={handlePrefill}
-          className="inline-flex items-center justify-center rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors shrink-0"
+          className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#0E7490] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#155E75] transition-colors shadow-xs shrink-0"
         >
           Pedir precio en {city}
         </a>
