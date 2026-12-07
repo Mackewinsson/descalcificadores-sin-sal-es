@@ -1883,6 +1883,407 @@ export const nichePages: NichePageData[] = [
       "zonas/barcelona",
     ],
   },
+  {
+    slug: "blog/descalcificador-sin-sal-ocu-analisis-tecnico",
+    title: "Descalcificador sin sal según criterios OCU: ¿funciona o es mejor con sal?",
+    metaDescription:
+      "Análisis técnico independiente sobre descalcificadores sin sal (criterios OCU y ensayos DVGW-W512): por qué fallan los imanes, cómo rinde el TAC/NAC y cuándo elegir equipo con sal.",
+    kicker: "Blog Técnico · Análisis Independiente",
+    h1: "Descalcificador sin sal según criterios OCU: qué funciona y qué es mejor",
+    keyMetricBadge: "TAC: 90–99 % anti-incrustación (DVGW-W512) · Imanes: baja fiabilidad",
+    directAnswer:
+      "Los análisis técnicos y comparativas tipo OCU distinguen claramente entre tecnologías sin sal: los imanes pasivos muestran eficacia muy limitada en agua dura, mientras los acondicionadores TAC certificados (norma DVGW-W512) previenen entre un 90 % y un 99 % de la incrustación en tuberías hasta 45 °fH. Frente a un equipo con sal, el TAC cuesta 780–1.450 € instalado y no altera la dureza medida (°fH) ni la potabilidad.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Descalcificador sin sal OCU y eficacia real", href: "/blog/descalcificador-sin-sal-ocu-analisis-tecnico/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Asesoramiento técnico TAC sin sal vs intercambio iónico con sal",
+      description:
+        "Evaluación objetiva según dureza en °fH, espacio en vivienda y normativa DVGW-W512 para elegir entre sistema sin sal o con sal.",
+      lowPrice: 780,
+      highPrice: 1550,
+      priceCurrency: "EUR",
+      unitText: "equipo instalado",
+      areaServed: ["Madrid", "Barcelona", "Valencia", "Alicante", "Murcia", "Málaga", "Zaragoza"],
+    },
+    comparisonTable: {
+      caption: "Evaluación de ingeniería: qué miden los ensayos en cada tecnología",
+      headers: [
+        "Tecnología evaluada",
+        "¿Reduce los °fH en el test?",
+        "Prevención de costra en caldera",
+        "Sensibilidad a temperatura / reposo",
+        "Veredicto técnico",
+      ],
+      rows: [
+        {
+          cells: [
+            "TAC / NAC (cristalización asistida)",
+            "No (mantiene Ca y Mg disueltos)",
+            "90 – 99 % bajo norma DVGW-W512 hasta 45 °fH",
+            "Efecto estable 48–72 h; eficaz hasta ~80 °C",
+            "Mejor opción sin sal ni desagüe",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Magnético / Electromagnético",
+            "No",
+            "Errática (20–55 % en laboratorio; cae >30 °fH)",
+            "Se pierde rápido si el agua estanca o calienta",
+            "No recomendado en aguas muy duras",
+          ],
+        },
+        {
+          cells: [
+            "Intercambio iónico con sal",
+            "Sí (baja a 0–5 °fH reales)",
+            "99 % (elimina calcio por intercambio con sodio)",
+            "Independiente de caudal o temperatura",
+            "Mejor si >45 °fH o se busca agua blanda al tacto",
+          ],
+        },
+        {
+          cells: [
+            "Ánodo electrolítico (zinc)",
+            "No",
+            "65 – 80 % en tramos cortos",
+            "Requiere pH estable y renovación de ánodo",
+            "Válido como protección puntual",
+          ],
+        },
+      ],
+      footnote:
+        "Nota de laboratorio: un test de gotas EDTA siempre seguirá marcando la dureza original tras un equipo TAC porque no elimina calcio; la eficacia se mide por peso de incrustación en intercambiador (DVGW-W512).",
+    },
+    sections: [
+      {
+        heading: "Qué evalúan exactamente los estudios independientes y tipo OCU",
+        paragraphs: [
+          "Cuando una organización de consumidores o un laboratorio de fontanería analiza si un descalcificador sin sal funciona, la confusión habitual viene de medir la dureza del agua a la salida con un kit de gotas EDTA. Todos los equipos sin sal (TAC, magnéticos, electrónicos o electrolíticos) devuelven exactamente los mismos °fH que a la entrada porque no extraen el calcio del agua.",
+          "Los protocolos de ingeniería serios (como la norma alemana DVGW-W512 o las pruebas en banco de calentadores) miden la masa de carbonato cálcico incrustada sobre una resistencia a 60–80 °C tras hacer circular varios metros cúbicos de agua dura, comparando un circuito sin tratar frente al circuito protegido.",
+        ],
+        bullets: [
+          "Los imanes permanentes y muchas bobinas de bajo voltaje no superan de forma consistente el corte del 80 % exigido por la DVGW-W512.",
+          "Los medios catalíticos TAC (Template Assisted Crystallization) convierten los iones en microcristales estables que no se adhieren a cobre, acero inoxidable ni placas de caldera.",
+          "Las resinas con sal eliminan físicamente calcio y magnesio intercambiándolos por sodio, reduciendo los °fH medidos.",
+        ],
+      },
+      {
+        heading: "Por qué tantos usuarios dicen que los sin sal no funcionan",
+        paragraphs: [
+          "La mayoría de las opiniones negativas en España proceden de tres errores: comprar inhibidores magnéticos de 40–120 € creyendo que ablandan el agua, instalar equipos sin sal en zonas extremas de 50–60 °fH (como sur de Alicante o Murcia) o esperar que desaparezcan por completo las gotas secas blancas sobre mamparas negras.",
+          "En un sistema TAC, el agua evaporada sobre un cristal oscuro sigue dejando un polvo fino de microcristales, pero la diferencia crítica es que se limpia con un paño seco sin rascar y que la caldera, el termo y las tuberías quedan libres de piedra caliza.",
+        ],
+        bullets: [
+          "Dureza <15 °fH: no compres nada; no amortizas el equipo.",
+          "Dureza 20–45 °fH: un TAC certificado protege la instalación con 0 L de rechazo.",
+          "Dureza >45 °fH: valora intercambio iónico con sal si dispones de desagüe.",
+        ],
+      },
+      {
+        heading: "Qué es mejor en tu caso: descalcificador con sal o sin sal",
+        paragraphs: [
+          "La elección óptima depende de cuatro variables medibles: tus °fH reales, si tienes desagüe y enchufe en la acometida, si alguien en casa tiene dieta estricta baja en sodio y qué priorizas entre proteger tuberías o notar el agua jabonosa.",
+          "Si vives en un piso sin desagüe en el registro de llaves (Madrid sur, Barcelona, Valencia, Málaga o Zaragoza), el TAC es la única alternativa técnicamente solvente. En un chalet con cuarto técnico, desagüe y más de 45 °fH, el equipo de resinas con sal ofrece tacto sedoso y cero marcas en mamparas.",
+        ],
+        bullets: [
+          "Gasto anual sin sal (TAC): 15–18 € en prefiltro + ~160 € de cartucho cada 2–3 años (~70 €/año).",
+          "Gasto anual con sal: 70–120 € en sacos de sal + 3.000–6.000 L de agua de lavado + electricidad.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿La OCU recomienda un descalcificador sin sal frente a uno con sal?",
+        answer:
+          "Los análisis comparativos de consumo señalan que los equipos magnéticos simples carecen de respaldo sólido, que los de intercambio iónico con sal son los únicos que reducen la dureza medida (°fH), y que los sistemas de cristalización asistida (TAC) certificados son la opción sin sal válida para proteger instalaciones sin añadir sodio ni verter salmuera.",
+      },
+      {
+        question: "¿Cómo sé si un descalcificador sin sal funciona si el test de gotas da igual?",
+        answer:
+          "Comprobando la diferencia en los puntos críticos: ausencia de costra dura en aireadores y resistencias de hervidor tras 4–8 semanas, limpieza fácil de gotas en grifería sin antical ácido y estabilidad del salto térmico en caldera o aerotermia.",
+      },
+      {
+        question: "¿El descalcificador sin sal reduce el gasto de detergente y jabón?",
+        answer:
+          "Solo ligeramente (alrededor de un 10–15 %), porque el calcio sigue disuelto en el agua. Si tu prioridad absoluta es cortar el jabón a la mitad y evitar cualquier residuo al secar en mamparas, necesitas resinas con sal.",
+      },
+      {
+        question: "¿Qué pasa si supero los 45 °fH con un equipo TAC sin sal?",
+        answer:
+          "Por encima de 45 °fH el tiempo de contacto dentro de un cartucho estándar de 10 pulgadas puede quedarse corto en caudales altos. En ese rango hace falta sobredimensionar a formato 20\" de alto volumen o instalar intercambio iónico con sal.",
+      },
+    ],
+    relatedSlugs: [
+      "sistemas/tac-vs-electroiman-vs-sal",
+      "blog/descalcificador-sin-sal-opiniones-reales-funciona",
+      "comparativa/mejores-descalcificadores-sin-sal",
+      "guias/dureza-del-agua-espana-por-provincia",
+    ],
+  },
+  {
+    slug: "blog/descalcificador-sin-sal-leroy-merlin-vs-profesional-tac",
+    title: "Descalcificador sin sal Leroy Merlin, Rotek y bricolaje vs TAC profesional (precios)",
+    metaDescription:
+      "Comparativa de precios y rendimiento entre descalcificadores sin sal de Leroy Merlin, Amazon/Rotek y equipos profesionales TAC para toda la casa (60 € vs 780–1.450 €).",
+    kicker: "Blog Técnico · Precios y Retail vs Profesional",
+    h1: "Descalcificador sin sal Leroy Merlin y Rotek vs TAC profesional para toda la casa",
+    keyMetricBadge: "Retail DIY: 60–450 € · TAC toda la casa: 780–1.450 € instalado",
+    directAnswer:
+      "Un descalcificador sin sal de gran superficie (Leroy Merlin, Bricodepot o marcas online tipo Rotek) cuesta entre 60 y 450 € y suele usar imanes, bobinas inductivas o cartuchos de polifosfatos para un caudal limitado. Frente a ellos, un sistema TAC profesional para toda la casa (780–1.450 € instalado) entrega 1,5–2,5 m³/h certificados, mantiene presión en duchas simultáneas y protege calderas de hasta 45 °fH sin electricidad.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Leroy Merlin y Rotek vs TAC profesional", href: "/blog/descalcificador-sin-sal-leroy-merlin-vs-profesional-tac/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Instalación de descalcificador TAC certificado para toda la casa",
+      description:
+        "Sustitución o montaje completo con prefiltro de sedimentos, bypass de 3 llaves y cartucho TAC de alto caudal frente a soluciones DIY.",
+      lowPrice: 780,
+      highPrice: 1450,
+      priceCurrency: "EUR",
+      unitText: "sistema completo instalado",
+      areaServed: ["Madrid", "Barcelona", "Valencia", "Alicante", "Málaga", "Zaragoza"],
+    },
+    comparisonTable: {
+      caption: "Comparativa de compra y rendimiento: gran superficie / online vs TAC profesional",
+      headers: [
+        "Tipo de equipo",
+        "Precio solo equipo",
+        "Precio con instalación",
+        "Caudal real sin pérdida de presión",
+        "Cobertura recomendada",
+      ],
+      rows: [
+        {
+          cells: [
+            "Imán / abrazadera DIY (Leroy Merlin, Amazon)",
+            "35 – 120 €",
+            "35 – 120 € (autoclocación)",
+            "No restringe paso (sin filtro)",
+            "Efecto muy limitado; no protege toda la casa >25 °fH",
+          ],
+        },
+        {
+          cells: [
+            "Inhibidor electrónico / Rotek o bobina enchufable",
+            "140 – 450 €",
+            "200 – 580 €",
+            "Sin caída (externo) o paso 3/4\"",
+            "Vivienda pequeña si <30 °fH y hay enchufe",
+          ],
+        },
+        {
+          cells: [
+            "Vaso de polifosfatos en línea (gran superficie)",
+            "45 – 110 €",
+            "210 – 420 €",
+            "0,8 – 1,2 m³/h (solo 1 punto)",
+            "Solo entrada fría de caldera o termo (no toda la casa)",
+          ],
+        },
+        {
+          cells: [
+            "TAC profesional Big Blue 10\" / 20\" + prefiltro + bypass",
+            "540 – 1.100 €",
+            "780 – 1.450 €",
+            "1,5 – 2,5 m³/h (2–4 baños simultáneos)",
+            "Toda la casa hasta 45 °fH con recambio cada 2–3 años",
+          ],
+          highlighted: true,
+        },
+      ],
+      footnote:
+        "Precios orientativos en España con IVA incluido. Un montaje profesional incluye válvulas de corte, bypass de 3 llaves, prefiltro de 5–20 micras y prueba de estanqueidad.",
+    },
+    sections: [
+      {
+        heading: "Qué venden realmente en Leroy Merlin, Bricomart o tiendas tipo Rotek",
+        paragraphs: [
+          "Al buscar descalcificador sin sal en grandes superficies de bricolaje o marketplaces aparecen tres familias muy distintas bajo el mismo reclamo comercial: pinzas magnéticas de neodimio de 40–90 €, equipos electrónicos inductivos o capacitivos de 150–450 € (como modelos tipo Rotek o Hydroflow domésticos) y vasos dosificadores de silicofosfatos/polifosfatos de 50–100 €.",
+          "Ninguno de los dos primeros modifica la estructura cristalina con la tasa repetible de un lecho fluidizado TAC, y los vasos de polifosfatos económicos están pensados únicamente para proteger el ramal de entrada de una caldera (agua no destinada a consumo en grandes caudales continuos, con reposición de cargas cada 4–6 meses).",
+        ],
+        bullets: [
+          "Pinza magnética (40–90 €): 0 mantenimiento, pero sin base sólida para proteger un piso o chalet con 35 °fH.",
+          "Electrónico / bobina (150–450 €): útil solo si el fabricante acredita frecuencia modulada en tramo recto metálico/PEX y dureza moderada (<30 °fH).",
+          "Vaso polifosfatos (50–100 €): excelente relación precio/protección para termo eléctrico o caldera, insuficiente para toda la vivienda.",
+        ],
+      },
+      {
+        heading: "Por qué el caudal (m³/h) decide si puedes usarlo para toda la casa",
+        paragraphs: [
+          "Un error clásico al comprar un portafiltros barato por internet es fijarse solo en el precio y acabar montando un vaso estrecho de 10\"×2,5\" en la entrada general de la vivienda. Ese tamaño sirve para un punto de consumo (0,5–0,8 m³/h), pero en cuanto se abren dos duchas o la lavadora llena a la vez, la presión en casa cae 1–1,5 bar.",
+          "Un equipo TAC profesional para toda la casa utiliza carcasa de gran caudal (Big Blue 10\"×4,5\" para 1–2 baños o 20\"×4,5\" / botella FRP para 3–4 baños) con conexiones de 3/4\" o 1\" reales, garantizando entre 1,5 y 2,5 m³/h sin estrangular el caudal ni saturar prematuramente el medio cerámico.",
+        ],
+        bullets: [
+          "Piso 1–2 baños: cuerpo 10\"×4,5\" con caudal mínimo de 1,5 m³/h (780–1.050 € instalado).",
+          "Chalet 3–4 baños: botella FRP o cuerpo 20\"×4,5\" de 2,2–2,5 m³/h (1.100–1.450 € instalado).",
+          "Siempre con prefiltro de sedimentos previo (5–20 micras) para que la arena o el óxido de red no tapone las perlas TAC.",
+        ],
+      },
+      {
+        heading: "Desglose real de precios instalado frente al ahorro a 5 años",
+        paragraphs: [
+          "Comprar un equipo por 200 € que después exige racores de latón, tres llaves de esfera para el bypass, soporte mural, latiguillos inoxidables y 2 horas de fontanero acaba costando entre 420 y 550 € sin ofrecer la durabilidad de un medio catalítico certificado.",
+          "En un horizonte de 5 años, un TAC profesional instalado por ~950 € con un único cambio de cartucho al tercer año (~160 €) y prefiltros anuales (15 €/año) suma unos 1.185 € totales, frente a una única avería de intercambiador de caldera de condensación (450–700 €) o un termo perforado por cal.",
+        ],
+        bullets: [
+          "Material de fontanería de bypass + válvulas: ~90–140 € si no viene en kit.",
+          "Mano de obra autorizada en España: 150–240 € según accesibilidad de la llave de paso.",
+          "Coste de operación TAC: ~60–75 €/año todo incluido (0 L de agua desperdiciada).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Sirve un descalcificador electrónico tipo Rotek para toda la casa?",
+        answer:
+          "Puede atenuar parcialmente las incrustaciones en viviendas con dureza baja o media (15–28 °fH) si se instala correctamente en un tramo recto despejado y con toma de 230 V. Por encima de 30–35 °fH o en tuberías con poco recorrido libre antes de derivaciones, un TAC físico ofrece resultados mucho más consistentes.",
+      },
+      {
+        question: "¿Puedo comprar el equipo en Leroy Merlin e instalarlo yo mismo?",
+        answer:
+          "Las pinzas magnéticas sí se colocan sin herramientas. En cambio, cualquier filtro o vaso TAC en la tubería general requiere cortar la acometida, hacer un bypass de 3 llaves, respetar la verticalidad del lecho y comprobar estanqueidad a 4–5 bar, por lo que conviene contar con un fontanero.",
+      },
+      {
+        question: "¿Por qué un cartucho TAC cuesta más que un filtro de polifosfatos?",
+        answer:
+          "Porque las esferas cerámicas TAC están recubiertas de sitios de nucleación a escala nanométrica que duran 2–3 años sin disolverse ni liberar químicos al agua, mientras los cristales de polifosfatos son sales consumibles baratas que se disuelven cada 4–6 meses.",
+      },
+      {
+        question: "¿Qué debe incluir un presupuesto profesional para toda la casa?",
+        answer:
+          "Debe detallar caudal nominal (≥1,5 m³/h), prefiltro de sedimentos previo, bypass de 3 llaves de paso para aislar el equipo sin cortar el agua de la vivienda, escuadra de fijación y la ficha del medio filtrante con límite de dureza en °fH.",
+      },
+    ],
+    relatedSlugs: [
+      "precios/cuanto-cuesta-instalar-descalcificador-sin-sal",
+      "comparativa/mejores-descalcificadores-sin-sal",
+      "blog/descalcificador-sin-sal-piso-pequeno-sin-desague",
+      "blog/descalcificador-sin-sal-ocu-analisis-tecnico",
+    ],
+  },
+  {
+    slug: "blog/como-quitar-cal-tuberias-y-si-se-puede-beber-agua",
+    title: "Cómo quitar la cal de las tuberías (cobre y agua caliente) y si se puede beber",
+    metaDescription:
+      "Guía práctica para quitar la cal de tuberías de cobre y circuitos de agua caliente sin reventar juntas, y por qué el agua de un descalcificador sin sal sí es potable para beber.",
+    kicker: "Blog Técnico · Limpieza de Tuberías y Potabilidad",
+    h1: "Cómo quitar la cal de las tuberías de cobre y agua caliente y si se puede beber el agua",
+    keyMetricBadge: "Potable al 100 % (0 mg sodio añadido) · Desincrustación en 6–12 semanas",
+    directAnswer:
+      "Sí se puede beber agua tratada con un descalcificador sin sal TAC, magnético o electrolítico: a diferencia de las resinas con sal, no añade sodio ni altera la potabilidad conforme al RD 3/2023. Para eliminar la cal ya adherida en tuberías de cobre y agua caliente, los equipos TAC producen una desincrustación progresiva en 6–12 semanas, mientras los tramos muy obstruidos requieren limpieza química controlada con bomba.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Quitar cal de tuberías y potabilidad", href: "/blog/como-quitar-cal-tuberias-y-si-se-puede-beber-agua/" },
+    ],
+    howTo: {
+      title: "Protocolo seguro para quitar la cal de tuberías de cobre y agua caliente",
+      totalTimeIso: "PT3H",
+      steps: [
+        {
+          name: "Diagnosticar si el atasco es en aireadores o en la tubería de agua caliente",
+          text: "Desenrosca los perlizadores de los grifos y comprueba el caudal solo en agua fría frente a agua caliente. Si el agua fría sale con fuerza y la caliente apenas tiene caudal, la obstrucción está en el intercambiador de la caldera o en los primeros metros de salida en cobre.",
+          duration: "PT20M",
+        },
+        {
+          name: "Limpiar aireadores, latiguillos y válvulas de corte",
+          text: "Sumerge los aireadores y alcachofas de ducha en ácido cítrico al 10 % o vinagre blanco templado durante 30 minutos. Sustituye los latiguillos flexibles endurecidos si superan los 8 años.",
+          duration: "PT40M",
+        },
+        {
+          name: "Realizar limpieza química profesional si hay pérdida severa de presión (>40 %)",
+          text: "En tuberías de cobre muy cerradas o serpentines de caldera casi bloqueados, un técnico conecta una bomba desincrustante en circuito cerrado con ácido inhibido (compatible con cobre y latón) y neutralizador posterior antes de aclarar.",
+          duration: "PT1H30M",
+        },
+        {
+          name: "Instalar protección TAC sin sal en acometida para evitar que vuelva a formarse",
+          text: "Una vez recuperado el caudal, monta un prefiltro de sedimentos y un equipo TAC: los microcristales generados ayudan a desprender progresivamente la película antigua de cal sin atacar las soldaduras de cobre.",
+          duration: "PT30M",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: "¿Se puede beber agua de un descalcificador sin sal?",
+        paragraphs: [
+          "Sí, con total seguridad en los sistemas físicos sin aditivos (TAC/NAC, magnéticos, electromagnéticos y electrolíticos de zinc alimentario). Como no realizan intercambio iónico con cloruro sódico, no incorporan ni un miligramo extra de sodio al agua potable y conservan intactos el calcio y el magnesio naturales dentro de los parámetros del Real Decreto 3/2023 de aguas de consumo.",
+          "La única excepción dentro de los equipos 'sin sal' son los dosificadores de polifosfatos puros para calderas industriales o circuitos de calefacción: en uso doméstico para agua sanitaria debe verificarse siempre que utilicen cargas de grado alimentario (certificación EN 1209/1212) y, aun así, suelen instalarse solo en la entrada de la caldera para no alterar el sabor del grifo de cocina.",
+        ],
+        bullets: [
+          "Descalcificador con sal: añade ~8 mg/L de sodio por cada °fH eliminado (desaconsejado en hipertensos o lactantes si supera ciertos umbrales sin ósmosis).",
+          "Descalcificador TAC sin sal: 0 mg/L de sodio añadido; agua 100 % bebible directamente del grifo.",
+          "Opcional si buscas agua de mineralización muy débil: combinar TAC en acometida con ósmosis inversa en cocina.",
+        ],
+      },
+      {
+        heading: "Por qué la cal tapona primero las tuberías de cobre de agua caliente",
+        paragraphs: [
+          "El bicarbonato cálcico disuelto es mucho menos soluble cuando sube la temperatura. Por encima de 55–60 °C (precisamente a la salida de calderas, termos eléctricos y bombas de calor de aerotermia), el calcio precipita rápidamente sobre las paredes rugosas de las tuberías de cobre antiguas y sus codos soldados.",
+          "Por eso en viviendas de más de 15 años en la costa mediterránea o el valle del Ebro es habitual tener buena presión en el grifo de agua fría y apenas un hilo de agua en la ducha cuando se pide agua caliente.",
+        ],
+        bullets: [
+          "Regla térmica: cada 10 °C por encima de 55 °C multiplica la velocidad de incrustación en cobre.",
+          "Ajusta el ACS (agua caliente sanitaria) de tu caldera o termo a 50–55 °C máximo (con ciclo antilegionela programado) para frenar el depósito.",
+          "Evita verter salfumán o ácidos fuertes por las tuberías de cobre: perforan las soldaduras de estaño-plata y provocan fugas ocultas.",
+        ],
+      },
+      {
+        heading: "Desincrustación progresiva con TAC vs limpieza con bomba en circuito cerrado",
+        paragraphs: [
+          "Un equipo TAC instalado en la entrada general no solo evita nueva cal: al generar millones de microcristales estables y liberar CO2 disuelto de forma suave en el flujo, va erosionando y desprendiendo la capa superficial de carbonato ya existente en las tuberías durante las primeras 6 a 12 semanas.",
+          "Ahora bien, si una tubería de cobre de 15 mm está cerrada al 70 % por un tapón calcáreo sólido, ningún descalcificador (ni con sal ni sin sal) la abrirá en dos días. En ese caso es obligatorio realizar primero un descalcificado mecánico/químico con bomba externa e inhibidor de corrosión específico para cobre, y protegerla después con el equipo TAC.",
+        ],
+        bullets: [
+          "Pérdida de caudal leve (<20 %): instala TAC y limpia los aireadores cada 15 días durante el primer mes al ir soltando arenilla.",
+          "Pérdida de caudal grave (>40 % en ACS): limpieza previa con bomba + inhibidor de cobre antes de conectar el equipo definitivo.",
+          "Nunca omitas el filtro de sedimentos previo ni limpies la red sin revisar los filtros de entrada de la caldera.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿El agua de un descalcificador sin sal cambia de sabor al beberla?",
+        answer:
+          "No añade gusto salado ni químico porque mantiene exactamente la misma composición mineral (calcio, magnesio y bicarbonatos) sin agregar sodio. Al contrario, si el equipo incluye una etapa de carbón activo previo, elimina el sabor a cloro de la red.",
+      },
+      {
+        question: "¿Puedo limpiar las tuberías de cobre de casa echando vinagre o ácido desde la llave de paso?",
+        answer:
+          "No es recomendable hacerlo de forma casera sin bomba ni neutralizador: el vinagre doméstico apenas disuelve costras gruesas en frío y los ácidos fuertes sin inhibidor de corrosión atacan juntas de goma, latón y soldaduras del cobre.",
+      },
+      {
+        question: "¿Si pongo un descalcificador sin sal saldrán trozos de cal por los grifos al principio?",
+        answer:
+          "Puede ocurrir de forma leve durante las primeras 4–8 semanas en viviendas con tuberías antiguas muy incrustadas: la cal vieja se reblandece en escamas finas que quedan retenidas en los aireadores de los grifos. Basta con desenroscar y enjuagar los filtros de los grifos un par de veces.",
+      },
+      {
+        question: "¿Puedo regar plantas o dar agua de descalcificador sin sal a mascotas?",
+        answer:
+          "Sí. A diferencia de los descalcificadores tradicionales con sal (cuyo exceso de sodio puede dañar plantas sensibles y no es recomendable para animales con dieta controlada), el agua tratada con tecnología sin sal mantiene su perfil mineral natural.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/como-proteger-caldera-y-aerotermia-de-la-cal",
+      "blog/agua-dura-espana-mapa-cuando-necesitas-descalcificador",
+      "sistemas/tac-vs-electroiman-vs-sal",
+      "blog/descalcificador-sin-sal-ocu-analisis-tecnico",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {
