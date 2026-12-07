@@ -1310,6 +1310,579 @@ export const nichePages: NichePageData[] = [
       "zonas/madrid",
     ],
   },
+  {
+    slug: "blog/descalcificador-sin-sal-opiniones-reales-funciona",
+    title: "Descalcificador sin sal: ¿funciona realmente? Opiniones y pruebas (2026)",
+    metaDescription:
+      "Análisis técnico de opiniones reales sobre descalcificadores sin sal (TAC, electromagnéticos y polifosfatos). Por qué el test de gotas sigue marcando °fH, límite real hasta 45 °fH y costes (600–1.500 €).",
+    kicker: "Blog Técnico · Pruebas y Opiniones Reales",
+    h1: "Descalcificador sin sal: ¿funciona realmente? Opiniones técnicas y pruebas",
+    keyMetricBadge: "Eficacia DVGW hasta 45 °fH · 600 € – 1.500 € equipo",
+    directAnswer:
+      "Un descalcificador sin sal basado en cristalización asistida (TAC, 600–1.500 € más 180–300 € de montaje) sí funciona para proteger tuberías, calderas y electrodomésticos hasta 40–45 °fH. Sin embargo, no reduce la dureza química en un test de gotas ni deja sensación jabonosa, y los imanes baratos (<200 €) pierden eficacia por encima de 25–30 °fH.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "¿Funciona el descalcificador sin sal?", href: "/blog/descalcificador-sin-sal-opiniones-reales-funciona/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Asesoramiento e instalación de sistemas TAC sin sal certificados",
+      description:
+        "Evaluación técnica de caudal y dureza °fH para instalar descalcificadores sin sal de eficacia probada en viviendas españolas.",
+      lowPrice: 600,
+      highPrice: 1500,
+      priceCurrency: "EUR",
+      unitText: "equipo",
+      areaServed: ["Madrid", "Barcelona", "Valencia", "Alicante", "Murcia", "Málaga", "Zaragoza"],
+    },
+    comparisonTable: {
+      caption: "Qué esperar realmente según tecnología sin sal frente a opiniones habituales",
+      headers: [
+        "Tecnología",
+        "Incrustación en caldera",
+        "Test de gotas (°fH)",
+        "Manchas en mampara",
+        "Límite fiable",
+      ],
+      rows: [
+        {
+          cells: [
+            "TAC (Watts OneFlow / ScaleStop)",
+            "Evita sarro duro (>90 % reducción DVGW W512)",
+            "Sin cambios (mantiene Ca y Mg)",
+            "Polvo blanco fino fácil de limpiar",
+            "Hasta 45 °fH",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Electromagnético profesional (Dropson)",
+            "Protección media-alta en flujo continuo",
+            "Sin cambios",
+            "Residuo blando variable",
+            "Hasta 32–35 °fH",
+          ],
+        },
+        {
+          cells: [
+            "Imanes pasivos económicos (<180 €)",
+            "Eficacia muy errática con agua parada",
+            "Sin cambios",
+            "Mantiene costra calcárea en >25 °fH",
+            "Máx. 20–25 °fH",
+          ],
+        },
+        {
+          cells: [
+            "Polifosfatos / Silifosfatos",
+            "Alta por debajo de 60 °C",
+            "Sin cambios",
+            "No evita manchas en sanitarios",
+            "Hasta 30 °fH",
+          ],
+        },
+      ],
+      footnote:
+        "Las opiniones negativas suelen deberse a esperar agua químicamente blanda (<5 °fH) o usar imanes pasivos en aguas >35 °fH.",
+    },
+    sections: [
+      {
+        heading: "Por qué el test de gotas sigue marcando los mismos °fH tras instalar TAC",
+        paragraphs: [
+          "La fuente número uno de reseñas negativas en internet es medir el agua del grifo con un reactivo colorimétrico o un medidor TDS tras instalar un equipo sin sal y comprobar que sigue marcando 32 °fH o 380 ppm.",
+          "Un acondicionador TAC no elimina los iones de calcio ni de magnesio: los nuclea sobre perlas cerámicas poliméricas para convertir el bicarbonato disuelto en microcristales estables de aragonito. Esos cristales viajan en suspensión sin adherirse al cobre o al acero inoxidable, pero siguen contabilizando como dureza total en cualquier test químico.",
+        ],
+        bullets: [
+          "No añade sodio al agua de boca (a diferencia del intercambio iónico con sal).",
+          "Los microcristales atraviesan la caldera de condensación sin formar costra aislante.",
+          "El residuo al evaporarse en encimeras negras o mamparas es polvo seco no incrustante.",
+        ],
+      },
+      {
+        heading: "Qué dicen las pruebas independientes (DVGW W512) y los fontaneros",
+        paragraphs: [
+          "Los sistemas TAC de gama profesional (como Watts OneFlow o NextScaleStop) superan el protocolo alemán DVGW W512 / IAPMO, que mide la reducción de precipitación calcárea en intercambiadores térmicos a 80 °C con eficiencias superiores al 90 % frente a tuberías sin tratar.",
+          "En contraste, los collarines magnéticos económicos de 60–150 € muestran resultados inconsistentes en viviendas reales porque el agua permanece estancada 6–10 horas cada noche y el campo magnético pierde efecto antes de llegar a la caldera.",
+        ],
+        bullets: [
+          "Exige un tiempo de contacto adecuado: cartucho de 10\" hasta 1,8 m³/h y 20\" por encima de 2,0 m³/h.",
+          "Imprescindible prefiltro de sedimentos de 5–20 micras para que el lodo o hierro no sature la resina TAC.",
+          "Vida útil del medio filtrante: 2 a 3 años (45–75 €/año prorrateados).",
+        ],
+      },
+      {
+        heading: "Cuándo las opiniones negativas tienen razón: los 3 límites físicos",
+        paragraphs: [
+          "Ningún sistema sin sal ofrece sensación jabonosa extrema en la ducha ni deja la mampara de cristal transparente sin secarla tras cada uso en ciudades como Valencia (40 °fH) o Alicante (45 °fH).",
+          "Además, por encima de 45–50 °fH o en aguas de pozo con hierro (>0,3 mg/L) o sílice elevada, el rendimiento del TAC cae y un descalcificador tradicional de resinas con sal sigue siendo la única vía para bajar la dureza real por debajo de 5 °fH.",
+        ],
+        bullets: [
+          "No usar sin desferrización previa si el agua supera 0,3 mg/L de hierro o 0,05 mg/L de manganeso.",
+          "Si tienes mamparas oscuras sin tratamiento antical y >42 °fH, valora un equipo con sal.",
+          "Presupuesto realista instalado en vivienda habitual: 780–1.550 € llave en mano.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Por qué hay opiniones tan opuestas sobre los descalcificadores sin sal?",
+        answer:
+          "Porque bajo el término 'sin sal' se venden desde imanes de 70 € sin certificación hasta equipos TAC con protocolo DVGW W512 de 900 €. Además, quien espera jabón más espumoso o 0 marcas al secarse el agua se siente decepcionado porque el calcio sigue presente en forma de microcristal.",
+      },
+      {
+        question: "¿Sirve un descalcificador sin sal si el agua tiene 40 °fH?",
+        answer:
+          "Sí, un equipo TAC dimensionado con cartucho 20\" y prefiltro protege la caldera y la grifería hasta 45 °fH. Por encima de 45 °fH es recomendable pasar a intercambio iónico con sal si tienes espacio y desagüe.",
+      },
+      {
+        question: "¿Cuánto dura el cartucho de un equipo TAC antes de perder eficacia?",
+        answer:
+          "Entre 24 y 36 meses según el volumen de agua consumido y la dureza de entrada. El recambio cuesta entre 130 € y 220 € cada 2–3 años, unos 45–75 € al año sin manipular sacos de sal.",
+      },
+      {
+        question: "¿Puedo probar si mi instalación ya mejora en las primeras semanas?",
+        answer:
+          "Sí: en 2–4 semanas notarás que los aireadores de los grifos dejan de obstruirse con piedra dura y que las gotas secas en acero inoxidable se retiran pasando un paño sin usar productos ácidos.",
+      },
+    ],
+    relatedSlugs: [
+      "comparativa/mejores-descalcificadores-sin-sal",
+      "sistemas/tac-vs-electroiman-vs-sal",
+      "zonas/valencia",
+      "precios/cuanto-cuesta-instalar-descalcificador-sin-sal",
+    ],
+  },
+  {
+    slug: "blog/como-proteger-caldera-y-aerotermia-de-la-cal",
+    title: "Cómo proteger caldera y aerotermia de la cal sin sal (Guía 2026)",
+    metaDescription:
+      "Protege el intercambiador de placas de tu caldera de condensación o aerotermia frente a la cal sin instalar descalcificador de sal: TAC, polifosfatos <60 °C, temperatura ACS y costes (120–1.450 €).",
+    kicker: "Blog Técnico · Calderas y Aerotermia",
+    h1: "Cómo proteger tu caldera y aerotermia de la cal sin instalar descalcificador de sal",
+    keyMetricBadge: "Ahorra 350–650 € en intercambiador · Límite ACS 55 °C",
+    directAnswer:
+      "Para proteger una caldera de condensación o equipo de aerotermia sin usar sal, instala un sistema TAC en la acometida (780–1.450 € instalado, válido hasta 45 °fH) o un dosificador de polifosfatos alimentarios en la entrada de agua fría de la caldera (210–440 €, válido hasta 30 °fH y 60 °C), ajustando el ACS a 50–55 °C.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Proteger caldera y aerotermia", href: "/blog/como-proteger-caldera-y-aerotermia-de-la-cal/" },
+    ],
+    showCalculator: false,
+    serviceOffer: {
+      name: "Protección antical sin sal para calderas y aerotermia",
+      description:
+        "Instalación de equipos TAC y dosificadores de polifosfatos para proteger intercambiadores de placas y acumuladores de aerotermia sin rechazo de agua.",
+      lowPrice: 210,
+      highPrice: 1450,
+      priceCurrency: "EUR",
+      unitText: "instalación completa",
+      areaServed: ["Madrid", "Barcelona", "Valencia", "Alicante", "Murcia", "Málaga", "Zaragoza"],
+    },
+    comparisonTable: {
+      caption: "Opciones sin sal para proteger calderas y aerotermia según dureza (°fH)",
+      headers: [
+        "Solución",
+        "Punto de montaje",
+        "Dureza y temperatura límite",
+        "Precio instalado (€)",
+        "Cobertura",
+      ],
+      rows: [
+        {
+          cells: [
+            "Cristalización TAC + prefiltro 5 µm",
+            "Entrada general vivienda",
+            "Hasta 45 °fH · Resiste 75–80 °C en placas",
+            "780 – 1.450 €",
+            "Caldera/aerotermia + toda la casa",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Dosificador polifosfatos / silifosfatos",
+            "Entrada agua fría de la caldera",
+            "Hasta 30 °fH · Máx. 60 °C (pierde efecto >65 °C)",
+            "210 – 440 €",
+            "Solo circuito ACS de caldera",
+          ],
+        },
+        {
+          cells: [
+            "Filtro magnético de lodos (circuito cerrado)",
+            "Retorno de calefacción / aerotermia",
+            "Independiente de °fH (protege bomba)",
+            "160 – 290 €",
+            "Solo circuito cerrado de radiadores/suelo",
+          ],
+        },
+      ],
+      footnote:
+        "No confundir el agua sanitaria (ACS), donde entra agua nueva con cal cada día, con el circuito cerrado de calefacción.",
+    },
+    howTo: {
+      title: "Protocolo técnico para proteger caldera o aerotermia sin sal",
+      totalTimeIso: "PT2H",
+      steps: [
+        {
+          name: "Diferenciar circuito de ACS y circuito cerrado de calefacción",
+          text: "El aporte diario de cal entra por el agua fría sanitaria (ACS) que pasa por el intercambiador de placas o el acumulador de aerotermia. El circuito cerrado solo requiere inhibidor y filtro magnético de lodos en el retorno.",
+          duration: "PT15M",
+        },
+        {
+          name: "Elegir TAC o polifosfatos según los °fH de tu zona",
+          text: "Si tu agua tiene entre 15 y 30 °fH y solo quieres proteger la caldera en piso sin espacio, instala un dosificador de polifosfatos en la entrada fría de la caldera. Entre 25 y 45 °fH (o con aerotermia con interacumulador), opta por TAC en la acometida general.",
+          duration: "PT20M",
+        },
+        {
+          name: "Limitar la temperatura de consigna ACS a 50–55 °C",
+          text: "La velocidad de precipitación del carbonato cálcico se dispara por encima de 55–60 °C. Ajustar la caldera a 48–52 °C (o la aerotermia a 50–55 °C con ciclo antilegionela semanal) reduce drásticamente el sarro y mejora el COP.",
+          duration: "PT10M",
+        },
+        {
+          name: "Añadir prefiltro de 5–20 micras y válvula de corte",
+          text: "Coloca un cartucho de sedimentos antes del equipo antical para retener arenilla de red y evitar que obstruya los microcanales del intercambiador de placas.",
+          duration: "PT1H15M",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: "Por qué la cal destruye los intercambiadores de placas y reduce el COP",
+        paragraphs: [
+          "Las calderas de condensación modernas y las bombas de calor aerotérmicas utilizan intercambiadores de placas de acero inoxidable con canales de apenas 1,5–2,5 mm de paso. Cuando el agua dura (>20 °fH) supera los 55 °C, el bicarbonato cálcico pierde CO2 y precipita como calcita sólida sobre las placas.",
+          "Cada milímetro de incrustación actúa como aislante térmico: reduce la transferencia de calor entre un 8 % y un 15 %, dispara la factura de gas o electricidad y termina provocando golpes de ariete, error de caudal o perforación del intercambiador (reparación de 350–650 €).",
+        ],
+        bullets: [
+          "Los fabricantes de calderas y aerotermia suelen exigir tratamiento antical a partir de 20–25 °fH para mantener la garantía del intercambiador.",
+          "En aerotermia con depósito ACS de 150–300 L el agua permanece caliente horas: la estabilidad térmica del TAC supera ampliamente a los polifosfatos.",
+        ],
+      },
+      {
+        heading: "Polifosfatos vs TAC en calderas y termos eléctricos",
+        paragraphs: [
+          "Un dosificador de polifosfatos de grado alimentario cuesta entre 120 € y 260 € más montaje y libera trazas (<5 ppm) que mantienen el calcio en suspensión mientras el agua no supere los 60 °C. Es la solución más barata para una caldera instantánea en pisos con dureza moderada (15–30 °fH).",
+          "Sin embargo, en termos eléctricos con resistencia sumergida a 70–80 °C o en acumuladores de aerotermia con ciclo antilegionela semanal a 65 °C, los polifosfatos pierden su capacidad secuestrante y se degradan. En esos escenarios o por encima de 30 °fH es obligatorio subir a cristalización TAC.",
+        ],
+        bullets: [
+          "Polifosfatos: recarga de cristales cada 6–12 meses (35–60 €/año).",
+          "TAC: resiste picos de temperatura hasta 80 °C sin liberar el calcio cristalizado.",
+          "Nunca uses agua osmotizada o descalcificada por debajo de 4–5 °fH en el llenado del circuito de aluminio-silicio sin consultar el manual de la caldera.",
+        ],
+      },
+      {
+        heading: "Cuidado con el circuito cerrado: qué necesita realmente tu aerotermia",
+        paragraphs: [
+          "Muchos propietarios instalan un descalcificador pensando en el suelo radiante o los radiadores. El circuito primario es cerrado: tras el llenado inicial, esa agua no se renueva y su calcio inicial se agota en semanas sin causar nuevas incrustaciones, salvo que haya fugas con rellenado constante.",
+          "El enemigo real del circuito de calefacción o aerotermia son los lodos de magnetita y óxido. Para proteger el circulador modulante y las válvulas de tres vías debes instalar un filtro desfangador magnético en el retorno y mantener el pH entre 7,0 y 8,5 con inhibidor anticorrosivo.",
+        ],
+        bullets: [
+          "Desfangador magnético en retorno: 160–290 € instalado, limpieza en 5 minutos al año.",
+          "Si la presión de la caldera cae cada mes, repara la microfuga antes de seguir metiendo agua nueva cargada de cal.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Un descalcificador de polifosfatos invalida el agua para cocinar o ducharse?",
+        answer:
+          "No si utiliza cargas certificadas de polifosfato/silifosfato de grado alimentario (norma EN 1208). Aun así, como dosifica directamente en la línea protegida, suele montarse exclusivamente en la entrada de agua fría de la caldera o termo.",
+      },
+      {
+        question: "¿Qué temperatura pongo en mi caldera o aerotermia para generar menos cal?",
+        answer:
+          "Fija el agua caliente sanitaria (ACS) entre 48 °C y 52 °C en calderas instantáneas para no mezclar tanto con agua fría, y entre 50 °C y 55 °C en depósitos de aerotermia (activando el choque térmico antilegionela solo una vez por semana).",
+      },
+      {
+        question: "¿Sirve el sistema TAC para proteger la resistencia de un termo eléctrico?",
+        answer:
+          "Sí. Como los microcristales de aragonito formados por el medio TAC no se adhieren ni siquiera sobre resistencias blindadas a 75 °C, evita la típica capa blanca que quema el ánodo de magnesio y dispara el consumo eléctrico.",
+      },
+      {
+        question: "¿El agua descalcificada con sal puede corroer el intercambiador de aluminio de mi caldera?",
+        answer:
+          "Un agua con sal llevada a 0 °fH y conductividad alta puede acelerar la corrosión en ciertos intercambiadores de aluminio-silicio si se usa para llenar el circuito cerrado de calefacción. El sistema TAC mantiene la química equilibrada (pH y dureza) sin ese riesgo.",
+      },
+    ],
+    relatedSlugs: [
+      "sistemas/tac-vs-electroiman-vs-sal",
+      "comparativa/mejores-descalcificadores-sin-sal",
+      "zonas/barcelona",
+      "zonas/zaragoza",
+    ],
+  },
+  {
+    slug: "blog/agua-dura-espana-mapa-cuando-necesitas-descalcificador",
+    title: "Agua dura en España: a partir de cuántos °fH necesitas descalcificador",
+    metaDescription:
+      "Mapa técnico de dureza del agua en España (°fH) y umbral exacto para instalar descalcificador: qué hacer por debajo de 15 °fH, entre 15–45 °fH (TAC sin sal) y por encima de 45 °fH.",
+    kicker: "Blog Técnico · Dureza del Agua en España",
+    h1: "Agua dura en España: a partir de cuántos °fH necesitas descalcificador",
+    keyMetricBadge: "Umbral clave: >20 °fH protección · >25 °fH TAC sin sal",
+    directAnswer:
+      "Necesitas proteger caldera y electrodomésticos a partir de 20 °fH (200 ppm) y un descalcificador general desde 25 °fH. Entre 25 y 45 °fH (Barcelona, Zaragoza, Málaga o Valencia) un sistema TAC sin sal (780–1.450 € instalado) resuelve las incrustaciones; por encima de 45–50 °fH (Alicante, Murcia, Baleares) suele requerirse equipo con sal.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "A partir de cuántos °fH necesitas descalcificador", href: "/blog/agua-dura-espana-mapa-cuando-necesitas-descalcificador/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Estudio de dureza °fH y selección de equipo antical en España",
+      description:
+        "Recomendación técnica y presupuesto según los grados franceses (°fH) exactos de tu municipio o código postal en España.",
+      lowPrice: 210,
+      highPrice: 1550,
+      priceCurrency: "EUR",
+      unitText: "solución instalada",
+      areaServed: ["Madrid", "Barcelona", "Valencia", "Alicante", "Murcia", "Málaga", "Sevilla", "Palma", "Zaragoza"],
+    },
+    comparisonTable: {
+      caption: "Escala de decisión técnica según dureza del agua (°fH) en España",
+      headers: [
+        "Rango de dureza (°fH)",
+        "Clasificación y ppm",
+        "Ciudades ejemplo en España",
+        "Decisión recomendada",
+        "Presupuesto orientativo",
+      ],
+      rows: [
+        {
+          cells: [
+            "< 15 °fH",
+            "Muy blanda / Blanda (<150 ppm)",
+            "Madrid centro (4–8 °fH), Vigo, Bilbao, Oviedo",
+            "No necesitas descalcificador (solo filtro sedimentos opcional)",
+            "0 – 90 €",
+          ],
+        },
+        {
+          cells: [
+            "15 – 25 °fH",
+            "Media / Ligeramente dura (150–250 ppm)",
+            "Sevilla (16–22 °fH), Córdoba, sur de Madrid (15–22 °fH)",
+            "Polifosfatos en caldera o TAC compacto si hay termo/aerotermia",
+            "210 – 950 €",
+          ],
+        },
+        {
+          cells: [
+            "25 – 45 °fH",
+            "Dura / Muy dura (250–450 ppm)",
+            "Barcelona (28–38 °fH), Zaragoza (26–38 °fH), Málaga (25–40 °fH), Valencia (35–42 °fH)",
+            "TAC sin sal en acometida general (0 L rechazo, sin sal)",
+            "780 – 1.450 €",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "> 45 °fH",
+            "Extrema (>450 ppm)",
+            "Alicante sur (40–52 °fH), Murcia (40–55 °fH), Palma (40–60 °fH)",
+            "Resinas con sal (si hay desagüe) o TAC 20\" sobredimensionado",
+            "980 – 1.550 €",
+          ],
+        },
+      ],
+      footnote:
+        "Conversión rápida: 1 °fH = 10 mg/L CaCO3 (ppm). 1 °dH alemán = 1,78 °fH.",
+    },
+    sections: [
+      {
+        heading: "La frontera geológica de la cal en España: silícea vs calcárea",
+        paragraphs: [
+          "España está dividida en dos grandes bloques hidrogeológicos. El cuadrante noroeste y el sistema central (Galicia, Asturias, Cantabria, gran parte del País Vasco, Extremadura y Madrid abastecida por el Canal de Isabel II) cuentan con aguas blandas de 3 a 12 °fH procedentes de granito y pizarra.",
+          "En cambio, todo el arco mediterráneo, Baleares, el valle del Ebro y buena parte de Andalucía oriental discurren sobre macizos calizos y yesíferos, superando habitualmente los 28 °fH y alcanzando picos de 45–60 °fH en zonas con aportación de pozos o desalinizadoras.",
+        ],
+        bullets: [
+          "Madrid norte/centro (4–8 °fH): instalar descalcificador aquí es un gasto innecesario.",
+          "Sur de Madrid (Getafe, Pinto, Aranjuez) con mezcla del Tajo: picos de 18–26 °fH.",
+          "Costa mediterránea (Barcelona a Murcia): agua dura todo el año, agravada en verano por mezcla de pozos.",
+        ],
+      },
+      {
+        heading: "Qué daño real produce cada tramo de °fH en tu vivienda",
+        paragraphs: [
+          "Por debajo de 15 °fH la cantidad de calcio disuelto es tan baja que apenas forma incrustación en 10 años de uso de la caldera. Entre 15 y 25 °fH empiezan a aparecer marcas blancas en grifos negros y la cal va cerrando el intercambiador de la caldera al cabo de 4–6 años.",
+          "A partir de 25–30 °fH el deterioro se acelera: las boquillas de ducha se taponan cada 6 meses, la resistencia de la lavadora acumula costra térmica que sube el gasto eléctrico un 12–18 % y las válvulas de cisterna pierden estanqueidad.",
+        ],
+        bullets: [
+          "De 20 a 30 °fH: amortización típica de protección antical en 3–4 años solo evitando averías en caldera.",
+          "Más de 35 °fH: obligatorio proteger toda la entrada de la vivienda para evitar sustituir grifería termostática y electrodomésticos antes de tiempo.",
+        ],
+      },
+      {
+        heading: "Cómo medir los °fH reales de tu grifo antes de comprar nada",
+        paragraphs: [
+          "Antes de encargar un equipo nunca te fíes solo de la media provincial, ya que dos barrios de la misma ciudad (por ejemplo en Barcelona, Málaga o Valencia) pueden variar en 12 °fH según el depósito o arteria que los suministre.",
+          "Compra un kit de titulación por gotas (10–15 € en ferretería o internet) o consulta el último boletín de tu código postal en el portal SINAC del Ministerio de Sanidad. Nunca uses un medidor electrónico de TDS para calcular °fH, ya que mide sólidos totales (sodio, sulfatos, cloruros) y no distingue la dureza cálcica.",
+        ],
+        bullets: [
+          "Test de gotas (titulación EDTA): precisión de ±1 °fH en 2 minutos.",
+          "Tiras reactivas: útiles solo como orientación gruesa (±5 °fH).",
+          "Medidor TDS (ppm): útil para comprobar ósmosis, no válido para medir cal.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Si mi agua tiene 22 °fH ya necesito un descalcificador para toda la casa?",
+        answer:
+          "Con 22 °fH estás en zona de dureza media. Si buscas gastar lo mínimo (210–440 €), basta un dosificador de polifosfatos para proteger la caldera; si quieres proteger también grifería, lavadora y lavavajillas sin sal, un TAC compacto de 10\" (650–950 €) es la opción equilibrada.",
+      },
+      {
+        question: "¿Por qué el agua de Alicante o Palma supera a veces los 50 °fH?",
+        answer:
+          "Por la combinación de acuíferos kársticos muy mineralizados y mezclas de caudales en épocas de baja pluviometría. En viviendas por encima de 45–50 °fH conviene comparar un equipo TAC de alto volumen frente a uno de resinas con sal.",
+      },
+      {
+        question: "¿Cómo paso de grados alemanes (°dH) a grados franceses (°fH)?",
+        answer:
+          "Multiplica los grados alemanes (°dH) por 1,78. Por ejemplo, si un manual indica un límite de 25 °dH, equivale a 44,5 °fH.",
+      },
+      {
+        question: "¿Si ya tengo una ósmosis inversa bajo el fregadero sigo necesitando descalcificador?",
+        answer:
+          "Sí, si superas los 25 °fH: la ósmosis solo filtra el agua del grifo de beber en la cocina, pero no protege la caldera, las duchas, el lavavajillas ni la lavadora; además, en aguas muy duras la membrana de ósmosis dura más si entra agua tratada.",
+      },
+    ],
+    relatedSlugs: [
+      "guias/dureza-del-agua-espana-por-provincia",
+      "zonas/madrid",
+      "zonas/malaga",
+      "zonas/alicante",
+    ],
+  },
+  {
+    slug: "blog/descalcificador-sin-sal-piso-pequeno-sin-desague",
+    title: "Descalcificador sin sal para piso pequeño sin desagüe ni enchufe (2026)",
+    metaDescription:
+      "Cómo instalar un descalcificador sin sal en un piso pequeño sin desagüe ni toma eléctrica: equipos compactos TAC 10\" (600–1.150 €) y polifosfatos para galería, bajo fregadero o armario de llaves.",
+    kicker: "Blog Técnico · Pisos sin Obra ni Desagüe",
+    h1: "Descalcificador sin sal para piso pequeño sin desagüe ni enchufe",
+    keyMetricBadge: "Ocupa 18×45 cm · 0 W electricidad y 0 L desagüe",
+    directAnswer:
+      "En un piso sin desagüe ni enchufe junto a la llave de paso general, un descalcificador TAC compacto de 10\"×4,5\" (18×45 cm, 600–1.150 € instalado) protege 1–2 baños hasta 45 °fH sin electricidad ni vertido de agua. Si solo quieres proteger la caldera de gas en la galería, un dosificador de polifosfatos cabe en 15 cm por 210–380 €.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Piso pequeño sin desagüe ni enchufe", href: "/blog/descalcificador-sin-sal-piso-pequeno-sin-desague/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Instalación compacta de descalcificador sin sal en pisos",
+      description:
+        "Montaje en galería, bajo fregadero o armario técnico de equipos TAC compactos sin toma eléctrica ni conexión a desagüe.",
+      lowPrice: 210,
+      highPrice: 1150,
+      priceCurrency: "EUR",
+      unitText: "equipo compacto instalado",
+      areaServed: ["Madrid", "Barcelona", "Valencia", "Alicante", "Málaga", "Zaragoza"],
+    },
+    howTo: {
+      title: "Cómo instalar un descalcificador sin sal en un piso pequeño en 2 horas",
+      totalTimeIso: "PT2H",
+      steps: [
+        {
+          name: "Localizar la llave de paso general y medir el hueco libre",
+          text: "Comprueba si la acometida entra por el falso techo del recibidor, bajo el fregadero o en la galería de la caldera. Un vaso TAC compacto Big Blue 10\" necesita unos 22 cm de ancho por 45 cm de alto (con 8 cm libres abajo para desenroscar el vaso).",
+          duration: "PT15M",
+        },
+        {
+          name: "Verificar presión estática y diámetro de tubería",
+          text: "Las instalaciones de piso suelen usar cobre o multicapa de 20 mm (3/4\"). Si la presión de la comunidad supera los 4,5–5 bar, añade una válvula reductora de presión antes del prefiltro.",
+          duration: "PT15M",
+        },
+        {
+          name: "Montar prefiltro de sedimentos y equipo TAC con bypass en línea",
+          text: "Instala el porta-filtros de 5–20 micras seguido del cartucho TAC en posición estrictamente vertical y un bypass de 3 llaves para permitir mantenimiento sin dejar el piso sin agua.",
+          duration: "PT1H15M",
+        },
+        {
+          name: "Purgar el aire y comprobar latiguillos y juntas",
+          text: "Abre el paso lentamente dejando correr el grifo más alejado durante 5 minutos para evacuar bolsas de aire y verifica estanqueidad bajo presión.",
+          duration: "PT15M",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: "Por qué un equipo con sal suele ser inviable en un piso estándar",
+        paragraphs: [
+          "Un descalcificador tradicional de resinas incluso en formato compacto ('cabinets' de 20–25 L) exige tres condiciones que rara vez coinciden junto a la llave de paso de un piso en España: una toma eléctrica a 230 V, un desagüe sifónico de al menos 32–40 mm con rebosadero de seguridad y 40×55 cm de suelo libre.",
+          "Además, obliga a subir sacos de 25 kg de sal en pastillas por el ascensor cada dos meses y provoca descargas ruidosas de regeneración nocturna de 120–180 litros.",
+        ],
+        bullets: [
+          "TAC compacto 10\": pesa ~5–7 kg en carga y se cuelga en pared con escuadra metálica.",
+          "Sin electroválvulas ni programador electrónico que puedan averiarse por humedad en la galería.",
+          "Cero riesgo de inundación por fallo de boya o atasco del tubo de desagüe.",
+        ],
+      },
+      {
+        heading: "Los 3 ubicaciones reales donde cabe un TAC compacto en piso",
+        paragraphs: [
+          "La ubicación más habitual es la galería cerrada junto a la caldera y la lavadora, donde suele pasar la derivación general o al menos el ramal de agua fría de cocina y baños. En edificios modernos también suele quedar un registro accesible sobre la puerta de entrada o en el mueble bajo el fregadero.",
+          "Si la entrada general está empotrada en un patinillo comunitario sin acceso, puedes proteger de forma local la caldera y la línea de agua caliente instalando el equipo justo antes de la caldera (el 70 % de los problemas graves de cal se producen en el agua caliente).",
+        ],
+        bullets: [
+          "Bajo fregadero: vaso 10\"×4,5\" (18 cm fondo × 36 cm alto) + prefiltro Slimline 10\".",
+          "Galería / lavadero: montaje en pared sobre la lavadora sin ocupar suelo.",
+          "Registro de llaves: requiere derivación con multicapa de 20 mm y 3 llaves de bola.",
+        ],
+      },
+      {
+        heading: "Caudal necesario para 1 o 2 baños sin perder presión en la ducha",
+        paragraphs: [
+          "El error más frecuente al comprar equipos ultrabaratos para piso es montar vasos estándar de 10\"×2,5\" pensados para ósmosis (caudal máx. 0,6–0,8 m³/h). Al abrir la ducha y el lavabo a la vez, la presión cae en picado.",
+          "Para un piso de 1–2 baños (1 a 4 personas) necesitas un cuerpo ancho tipo Big Blue 10\"×4,5\" con conexiones de 3/4\" o 1\" capaz de entregar 1,5–1,8 m³/h nominales con pérdida de carga inferior a 0,2 bar.",
+        ],
+        bullets: [
+          "1 baño (1–2 personas): caudal mínimo 1,0–1,3 m³/h -> TAC 10\"×4,5\" (600–950 €).",
+          "2 baños (3–4 personas): caudal mínimo 1,5–1,8 m³/h -> TAC 10\"×4,5\" de alto flujo o 20\" (850–1.150 €).",
+          "Recuerda dejar 8–10 cm libres debajo del vaso para cambiar el cartucho cada 2–3 años.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Necesito permiso de la comunidad de vecinos para instalarlo en mi piso?",
+        answer:
+          "No, siempre que el montaje se realice dentro de tu vivienda después de tu contador individual y llave de paso privativa. Solo requeriría permiso si quisieras colocarlo en el cuarto de contadores comunitario.",
+      },
+      {
+        question: "¿Un equipo electromagnético cabe mejor si no tengo ni 20 cm de hueco?",
+        answer:
+          "Sí ocupa menos en tubería (solo una bobina o cuerpo compacto), pero requiere obligatoriamente un enchufe cercano de 230 V, un tramo recto de tubería libre y su eficacia cae en aguas por encima de 32–35 °fH.",
+      },
+      {
+        question: "¿Puedo instalar un TAC en horizontal si tengo poco alto bajo el fregadero?",
+        answer:
+          "No es recomendable. Los lechos fluidizados TAC necesitan montaje vertical con flujo ascendente para que las perlas cerámicas se expandan de forma uniforme; en horizontal el agua crea caminos preferentes y pierde eficacia.",
+      },
+      {
+        question: "¿Qué mantenimiento requiere en un piso de alquiler o vivienda habitual?",
+        answer:
+          "Solo cambiar el cartucho previo de sedimentos cada 6–12 meses (12–18 €) y el cartucho TAC cada 24–36 meses (140–190 €). Si te mudas de un piso de alquiler, al llevar bypass de rosca puedes desmontarlo y llevártelo.",
+      },
+    ],
+    relatedSlugs: [
+      "precios/cuanto-cuesta-instalar-descalcificador-sin-sal",
+      "comparativa/mejores-descalcificadores-sin-sal",
+      "zonas/madrid",
+      "zonas/barcelona",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {

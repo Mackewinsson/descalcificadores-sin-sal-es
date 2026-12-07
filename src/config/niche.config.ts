@@ -154,5 +154,6 @@ export const nicheConfig = {
     { label: "Dureza °fH", href: "/guias/dureza-del-agua-espana-por-provincia/" },
     { label: "Precios", href: "/precios/cuanto-cuesta-instalar-descalcificador-sin-sal/" },
     { label: "Valencia", href: "/zonas/valencia/" },
+    { label: "Blog", href: "/blog/" },
   ],
 };
